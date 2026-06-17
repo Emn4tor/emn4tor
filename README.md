@@ -100,7 +100,7 @@ Ugly bc some of these seem to just dont load sometimes
 
   <div align="center">
     <div style="display: flex; flex-direction: row;">
-      <img src="https://lanyard.cnrad.dev/api/1171276279253827754?&idleMessage=Probably%20doing%20something%20else...&borderRadius=30px" alt="Discord activity" style="margin-right: 20px;" />
+      <a href="https://discord.com/users/1397925965249773620"><img src="https://lanyard.cnrad.dev/api/1397925965249773620?idleMessage=Ain't%20doing%20nothing%20rn%20-%20prolly%20sleeping&theme=dark&showDisplayName=true&hideDecoration=true" /></a>
       <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FEmn4tor&countColor=%23f47373" />
       <img src="https://wakatime.com/badge/user/032b60eb-cbef-4a22-8080-727ab2a727cf.svg" />
     </div>
