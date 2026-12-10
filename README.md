@@ -6,7 +6,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://emildesigns.de"><img src="https://img.shields.io/badge/emildesigns.de-0d1117?style=for-the-badge&logo=googlechrome&logoColor=a855f7" alt="Website"></a>
+  <a href="https://emn4tor.de"><img src="https://img.shields.io/badge/emn4tor.de-0d1117?style=for-the-badge&logo=googlechrome&logoColor=a855f7" alt="Website"></a>
   <a href="https://discord.com/users/1171276279253827754"><img src="https://img.shields.io/badge/Discord-0d1117?style=for-the-badge&logo=discord&logoColor=a855f7" alt="Discord"></a>
   <a href="https://www.youtube.com/@emn4tor/"><img src="https://img.shields.io/badge/YouTube-0d1117?style=for-the-badge&logo=youtube&logoColor=a855f7" alt="YouTube"></a>
   <a href="https://instagram.com/emn4tor"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=a855f7" alt="Instagram"></a>
