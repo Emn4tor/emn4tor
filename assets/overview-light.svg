@@ -17,7 +17,7 @@
 <text x="812" y="40" text-anchor="end" class="h">updated 10 Dec 2026</text>
 <text x="28" y="96" class="cap">contributions · last 12 months</text>
 <text x="26" y="152" font-size="54" class="b" style="fill:url(#g)" letter-spacing="-1">323</text>
-<text x="28" y="182" font-size="13" class="muted">623 all-time · on GitHub since 2021</text>
+<text x="28" y="182" font-size="13" class="muted">622 all-time · on GitHub since 2021</text>
 <text x="812" y="62" text-anchor="end" font-size="11" class="muted">weekly · peak 82</text>
 <line x1="340" y1="180.5" x2="812" y2="180.5" stroke="#eaeef2"/>
 <rect x="340.0" y="178" width="6.0" height="2" rx="1" fill="#eaeef2"/>
@@ -51,7 +51,7 @@
 <rect x="548.8" y="178" width="6.0" height="2" rx="1" fill="#eaeef2"/>
 <rect x="557.8" y="163.8" width="6.0" height="16.2" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.186s" fill="freeze" values="0;0;16.2" keyTimes="0;0.4098;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.186s" fill="freeze" values="180;180;163.8" keyTimes="0;0.4098;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of May 31: 2</title></rect>
 <text x="557.8" y="198" font-size="10" class="muted">Jun</text>
-<rect x="566.9" y="168.5" width="6.0" height="11.5" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.200s" fill="freeze" values="0;0;11.5" keyTimes="0;0.4167;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.200s" fill="freeze" values="180;180;168.5" keyTimes="0;0.4167;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Jun 7: 1</title></rect>
+<rect x="566.9" y="178" width="6.0" height="2" rx="1" fill="#eaeef2"/>
 <rect x="576.0" y="121.4" width="6.0" height="58.6" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.214s" fill="freeze" values="0;0;58.6" keyTimes="0;0.4234;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.214s" fill="freeze" values="180;180;121.4" keyTimes="0;0.4234;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Jun 14: 26</title></rect>
 <rect x="585.1" y="128.6" width="6.0" height="51.4" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.228s" fill="freeze" values="0;0;51.4" keyTimes="0;0.4300;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.228s" fill="freeze" values="180;180;128.6" keyTimes="0;0.4300;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Jun 21: 20</title></rect>
 <rect x="594.2" y="178" width="6.0" height="2" rx="1" fill="#eaeef2"/>
@@ -82,11 +82,11 @@
 <rect x="775.7" y="178" width="6.0" height="2" rx="1" fill="#eaeef2"/>
 <rect x="784.8" y="178" width="6.0" height="2" rx="1" fill="#eaeef2"/>
 <rect x="793.8" y="178" width="6.0" height="2" rx="1" fill="#eaeef2"/>
-<rect x="802.9" y="163.8" width="6.0" height="16.2" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.564s" fill="freeze" values="0;0;16.2" keyTimes="0;0.5524;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.564s" fill="freeze" values="180;180;163.8" keyTimes="0;0.5524;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Dec 6: 2</title></rect>
+<rect x="802.9" y="160.1" width="6.0" height="19.9" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.564s" fill="freeze" values="0;0;19.9" keyTimes="0;0.5524;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.564s" fill="freeze" values="180;180;160.1" keyTimes="0;0.5524;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Dec 6: 3</title></rect>
 <line x1="28" y1="216.5" x2="812" y2="216.5" stroke="#eaeef2"/>
-<g opacity="1"><animate attributeName="opacity" dur="1.250s" fill="freeze" values="0;0;1" keyTimes="0;0.7200;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="93.3" y="252" text-anchor="middle" font-size="20" class="b">323</text><text x="93.3" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">commits · 12 mo</text></g>
+<g opacity="1"><animate attributeName="opacity" dur="1.250s" fill="freeze" values="0;0;1" keyTimes="0;0.7200;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="93.3" y="252" text-anchor="middle" font-size="20" class="b">155</text><text x="93.3" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">commits · 12 mo</text></g>
 <line x1="158.7" y1="232" x2="158.7" y2="270" stroke="#eaeef2"/>
-<g opacity="1"><animate attributeName="opacity" dur="1.330s" fill="freeze" values="0;0;1" keyTimes="0;0.7368;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="224.0" y="252" text-anchor="middle" font-size="20" class="b">19</text><text x="224.0" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">pull requests</text></g>
+<g opacity="1"><animate attributeName="opacity" dur="1.330s" fill="freeze" values="0;0;1" keyTimes="0;0.7368;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="224.0" y="252" text-anchor="middle" font-size="20" class="b">18</text><text x="224.0" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">pull requests</text></g>
 <line x1="289.3" y1="232" x2="289.3" y2="270" stroke="#eaeef2"/>
 <g opacity="1"><animate attributeName="opacity" dur="1.410s" fill="freeze" values="0;0;1" keyTimes="0;0.7518;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="354.7" y="252" text-anchor="middle" font-size="20" class="b">4</text><text x="354.7" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">issues</text></g>
 <line x1="420.0" y1="232" x2="420.0" y2="270" stroke="#eaeef2"/>
@@ -94,5 +94,5 @@
 <line x1="550.7" y1="232" x2="550.7" y2="270" stroke="#eaeef2"/>
 <g opacity="1"><animate attributeName="opacity" dur="1.570s" fill="freeze" values="0;0;1" keyTimes="0;0.7771;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="616.0" y="252" text-anchor="middle" font-size="20" class="b">26</text><text x="616.0" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">public repos</text></g>
 <line x1="681.3" y1="232" x2="681.3" y2="270" stroke="#eaeef2"/>
-<g opacity="1"><animate attributeName="opacity" dur="1.650s" fill="freeze" values="0;0;1" keyTimes="0;0.7879;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="746.7" y="252" text-anchor="middle" font-size="20" class="b">0</text><text x="746.7" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">contributed to</text></g>
+<g opacity="1"><animate attributeName="opacity" dur="1.650s" fill="freeze" values="0;0;1" keyTimes="0;0.7879;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="746.7" y="252" text-anchor="middle" font-size="20" class="b">4</text><text x="746.7" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">contributed to</text></g>
 </svg>
