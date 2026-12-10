@@ -41,7 +41,7 @@ FEATURED = [
 NOW = [
     "a DAW in Rust · a dynamic island for KDE · E2EE peer-to-peer chat",
 ]
-TAGLINE = "full-stack dev from Brandenburg, DE"
+TAGLINE = "full-stack dev from Berlin-Brandenburg, DE"
 
 # Languages that say nothing about what you write.
 IGNORE_LANGS = {"HTML", "CSS", "SCSS", "Makefile", "Shell", "Batchfile", "Dockerfile",
@@ -118,6 +118,11 @@ query($owner: String!, $name: String!) {
 }"""
 
 
+def no_dashes(text: str) -> str:
+    """Swap em dashes for commas so no card shows one."""
+    return text.replace(" \u2014 ", ", ").replace("\u2014", ", ")
+
+
 def iso(d: dt.datetime) -> str:
     return d.strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -162,7 +167,7 @@ def fetch(token: str) -> dict:
             continue
         lang = r["primaryLanguage"] or {}
         featured.append({
-            "name": r["nameWithOwner"], "description": r["description"] or "",
+            "name": r["nameWithOwner"], "description": no_dashes(r["description"] or ""),
             "stars": r["stargazerCount"], "forks": r["forkCount"],
             "lang": lang.get("name"), "lang_color": lang.get("color"), "tag": tag,
         })
@@ -318,7 +323,7 @@ def card_hero(s: dict, data: dict, t: dict) -> str:
     streak = f"🔥 {s['current']}-day streak" if s["current"] >= 2 else f"best streak {s['longest']} days"
     lines = [
         ("cmd", "whoami"),
-        ("out", [(NAME, "b"), (f" · {LOGIN}", "a1"), (f" — {TAGLINE}", "muted")]),
+        ("out", [(NAME, "b"), (f" · {LOGIN}", "a1"), (f" · {TAGLINE}", "muted")]),
         ("cmd", "cat now.md"),
         *[("out", [(n, "")]) for n in NOW],
         ("cmd", "stats --last 12mo"),
@@ -330,7 +335,7 @@ def card_hero(s: dict, data: dict, t: dict) -> str:
         f'<path d="M1 12.5 A11.5 11.5 0 0 1 12.5 1 H{W - 12.5} A11.5 11.5 0 0 1 {W - 1} 12.5 V36 H1 Z" fill="{t["panel"]}"/>',
         f'<line x1="1" y1="36" x2="{W - 1}" y2="36" stroke="{t["border"]}"/>',
         *[f'<circle cx="{22 + i * 20}" cy="18.5" r="6" fill="{c}"/>' for i, c in enumerate(("#ff5f57", "#febc2e", "#28c840"))],
-        f'<text x="{W / 2}" y="23" text-anchor="middle" class="mono muted" font-size="12">emil@thecave: ~</text>',
+        f'<text x="{W / 2}" y="23" text-anchor="middle" class="mono muted" font-size="12">emil@eattherich: ~</text>',
     ]
     y, tm, cw = 70, 0.4, 8.6
     for i, (kind, content) in enumerate(lines):
