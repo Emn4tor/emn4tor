@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="840" height="290" viewBox="0 0 840 290" role="img" aria-label="323 contributions in the last 12 months">
+<title>323 contributions in the last 12 months</title>
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+  <linearGradient id="gv" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+</defs>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #e6edf3; white-space: pre; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  .muted { fill: #8b949e; }
+  .cap { font-size: 11px; letter-spacing: 1.2px; fill: #8b949e; text-transform: uppercase; }
+  .h { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 13px; fill: #8b949e; }
+  .b { font-weight: 700; }
+</style>
+<rect x="0.5" y="0.5" width="839" height="289" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="28" y="31" width="8" height="8" rx="2" fill="url(#g)" transform="rotate(45 32 35)"/><text x="44" y="40" class="h">github activity</text>
+<text x="812" y="40" text-anchor="end" class="h">updated 10 Dec 2026</text>
+<text x="28" y="96" class="cap">contributions · last 12 months</text>
+<text x="26" y="152" font-size="54" class="b" style="fill:url(#g)" letter-spacing="-1">323</text>
+<text x="28" y="182" font-size="13" class="muted">623 all-time · on GitHub since 2021</text>
+<text x="812" y="62" text-anchor="end" font-size="11" class="muted">weekly · peak 82</text>
+<line x1="340" y1="180.5" x2="812" y2="180.5" stroke="#21262d"/>
+<rect x="340.0" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="349.1" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="358.2" y="151.9" width="6.0" height="28.1" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="0.878s" fill="freeze" values="0;0;28.1" keyTimes="0;0.2027;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="0.878s" fill="freeze" values="180;180;151.9" keyTimes="0;0.2027;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Dec 28: 6</title></rect>
+<text x="358.2" y="198" font-size="10" class="muted">Jan</text>
+<rect x="367.2" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="376.3" y="127.4" width="6.0" height="52.6" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="0.906s" fill="freeze" values="0;0;52.6" keyTimes="0;0.2274;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="0.906s" fill="freeze" values="180;180;127.4" keyTimes="0;0.2274;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Jan 11: 21</title></rect>
+<rect x="385.4" y="143.7" width="6.0" height="36.3" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="0.920s" fill="freeze" values="0;0;36.3" keyTimes="0;0.2391;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="0.920s" fill="freeze" values="180;180;143.7" keyTimes="0;0.2391;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Jan 18: 10</title></rect>
+<rect x="394.5" y="160.1" width="6.0" height="19.9" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="0.934s" fill="freeze" values="0;0;19.9" keyTimes="0;0.2505;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="0.934s" fill="freeze" values="180;180;160.1" keyTimes="0;0.2505;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Jan 25: 3</title></rect>
+<rect x="403.5" y="168.5" width="6.0" height="11.5" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="0.948s" fill="freeze" values="0;0;11.5" keyTimes="0;0.2616;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="0.948s" fill="freeze" values="180;180;168.5" keyTimes="0;0.2616;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Feb 1: 1</title></rect>
+<text x="403.5" y="198" font-size="10" class="muted">Feb</text>
+<rect x="412.6" y="160.1" width="6.0" height="19.9" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="0.962s" fill="freeze" values="0;0;19.9" keyTimes="0;0.2723;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="0.962s" fill="freeze" values="180;180;160.1" keyTimes="0;0.2723;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Feb 8: 3</title></rect>
+<rect x="421.7" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="430.8" y="141.9" width="6.0" height="38.1" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="0.990s" fill="freeze" values="0;0;38.1" keyTimes="0;0.2929;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="0.990s" fill="freeze" values="180;180;141.9" keyTimes="0;0.2929;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Feb 22: 11</title></rect>
+<rect x="439.8" y="147.5" width="6.0" height="32.5" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.004s" fill="freeze" values="0;0;32.5" keyTimes="0;0.3028;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.004s" fill="freeze" values="180;180;147.5" keyTimes="0;0.3028;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Mar 1: 8</title></rect>
+<text x="439.8" y="198" font-size="10" class="muted">Mar</text>
+<rect x="448.9" y="131.3" width="6.0" height="48.7" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.018s" fill="freeze" values="0;0;48.7" keyTimes="0;0.3124;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.018s" fill="freeze" values="180;180;131.3" keyTimes="0;0.3124;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Mar 8: 18</title></rect>
+<rect x="458.0" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="467.1" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="476.2" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<text x="476.2" y="198" font-size="10" class="muted">Apr</text>
+<rect x="485.2" y="140.2" width="6.0" height="39.8" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.074s" fill="freeze" values="0;0;39.8" keyTimes="0;0.3482;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.074s" fill="freeze" values="180;180;140.2" keyTimes="0;0.3482;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Apr 5: 12</title></rect>
+<rect x="494.3" y="163.8" width="6.0" height="16.2" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.088s" fill="freeze" values="0;0;16.2" keyTimes="0;0.3566;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.088s" fill="freeze" values="180;180;163.8" keyTimes="0;0.3566;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Apr 12: 2</title></rect>
+<rect x="503.4" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="512.5" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<text x="512.5" y="198" font-size="10" class="muted">May</text>
+<rect x="521.5" y="163.8" width="6.0" height="16.2" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.130s" fill="freeze" values="0;0;16.2" keyTimes="0;0.3805;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.130s" fill="freeze" values="180;180;163.8" keyTimes="0;0.3805;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of May 3: 2</title></rect>
+<rect x="530.6" y="163.8" width="6.0" height="16.2" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.144s" fill="freeze" values="0;0;16.2" keyTimes="0;0.3881;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.144s" fill="freeze" values="180;180;163.8" keyTimes="0;0.3881;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of May 10: 2</title></rect>
+<rect x="539.7" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="548.8" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="557.8" y="163.8" width="6.0" height="16.2" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.186s" fill="freeze" values="0;0;16.2" keyTimes="0;0.4098;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.186s" fill="freeze" values="180;180;163.8" keyTimes="0;0.4098;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of May 31: 2</title></rect>
+<text x="557.8" y="198" font-size="10" class="muted">Jun</text>
+<rect x="566.9" y="168.5" width="6.0" height="11.5" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.200s" fill="freeze" values="0;0;11.5" keyTimes="0;0.4167;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.200s" fill="freeze" values="180;180;168.5" keyTimes="0;0.4167;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Jun 7: 1</title></rect>
+<rect x="576.0" y="121.4" width="6.0" height="58.6" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.214s" fill="freeze" values="0;0;58.6" keyTimes="0;0.4234;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.214s" fill="freeze" values="180;180;121.4" keyTimes="0;0.4234;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Jun 14: 26</title></rect>
+<rect x="585.1" y="128.6" width="6.0" height="51.4" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.228s" fill="freeze" values="0;0;51.4" keyTimes="0;0.4300;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.228s" fill="freeze" values="180;180;128.6" keyTimes="0;0.4300;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Jun 21: 20</title></rect>
+<rect x="594.2" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<text x="594.2" y="198" font-size="10" class="muted">Jul</text>
+<rect x="603.2" y="129.9" width="6.0" height="50.1" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.256s" fill="freeze" values="0;0;50.1" keyTimes="0;0.4427;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.256s" fill="freeze" values="180;180;129.9" keyTimes="0;0.4427;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Jul 5: 19</title></rect>
+<rect x="612.3" y="128.6" width="6.0" height="51.4" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.270s" fill="freeze" values="0;0;51.4" keyTimes="0;0.4488;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.270s" fill="freeze" values="180;180;128.6" keyTimes="0;0.4488;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Jul 12: 20</title></rect>
+<rect x="621.4" y="157.0" width="6.0" height="23.0" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.284s" fill="freeze" values="0;0;23.0" keyTimes="0;0.4548;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.284s" fill="freeze" values="180;180;157.0" keyTimes="0;0.4548;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Jul 19: 4</title></rect>
+<rect x="630.5" y="127.4" width="6.0" height="52.6" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.298s" fill="freeze" values="0;0;52.6" keyTimes="0;0.4607;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.298s" fill="freeze" values="180;180;127.4" keyTimes="0;0.4607;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Jul 26: 21</title></rect>
+<text x="630.5" y="198" font-size="10" class="muted">Aug</text>
+<rect x="639.5" y="76.0" width="6.0" height="104.0" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.312s" fill="freeze" values="0;0;104.0" keyTimes="0;0.4665;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.312s" fill="freeze" values="180;180;76.0" keyTimes="0;0.4665;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Aug 2: 82</title></rect>
+<rect x="648.6" y="168.5" width="6.0" height="11.5" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.326s" fill="freeze" values="0;0;11.5" keyTimes="0;0.4721;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.326s" fill="freeze" values="180;180;168.5" keyTimes="0;0.4721;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Aug 9: 1</title></rect>
+<rect x="657.7" y="160.1" width="6.0" height="19.9" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.340s" fill="freeze" values="0;0;19.9" keyTimes="0;0.4776;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.340s" fill="freeze" values="180;180;160.1" keyTimes="0;0.4776;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Aug 16: 3</title></rect>
+<rect x="666.8" y="128.6" width="6.0" height="51.4" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.354s" fill="freeze" values="0;0;51.4" keyTimes="0;0.4830;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.354s" fill="freeze" values="180;180;128.6" keyTimes="0;0.4830;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Aug 23: 20</title></rect>
+<rect x="675.8" y="168.5" width="6.0" height="11.5" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.368s" fill="freeze" values="0;0;11.5" keyTimes="0;0.4883;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.368s" fill="freeze" values="180;180;168.5" keyTimes="0;0.4883;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Aug 30: 1</title></rect>
+<text x="675.8" y="198" font-size="10" class="muted">Sep</text>
+<rect x="684.9" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="694.0" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="703.1" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="712.2" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<text x="712.2" y="198" font-size="10" class="muted">Oct</text>
+<rect x="721.2" y="163.8" width="6.0" height="16.2" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.438s" fill="freeze" values="0;0;16.2" keyTimes="0;0.5132;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.438s" fill="freeze" values="180;180;163.8" keyTimes="0;0.5132;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Oct 4: 2</title></rect>
+<rect x="730.3" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="739.4" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="748.5" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="757.5" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<text x="757.5" y="198" font-size="10" class="muted">Nov</text>
+<rect x="766.6" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="775.7" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="784.8" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="793.8" y="178" width="6.0" height="2" rx="1" fill="#21262d"/>
+<rect x="802.9" y="163.8" width="6.0" height="16.2" rx="2.0" fill="url(#gv)"><animate attributeName="height" dur="1.564s" fill="freeze" values="0;0;16.2" keyTimes="0;0.5524;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.564s" fill="freeze" values="180;180;163.8" keyTimes="0;0.5524;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>week of Dec 6: 2</title></rect>
+<line x1="28" y1="216.5" x2="812" y2="216.5" stroke="#21262d"/>
+<g opacity="1"><animate attributeName="opacity" dur="1.250s" fill="freeze" values="0;0;1" keyTimes="0;0.7200;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="93.3" y="252" text-anchor="middle" font-size="20" class="b">323</text><text x="93.3" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">commits · 12 mo</text></g>
+<line x1="158.7" y1="232" x2="158.7" y2="270" stroke="#21262d"/>
+<g opacity="1"><animate attributeName="opacity" dur="1.330s" fill="freeze" values="0;0;1" keyTimes="0;0.7368;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="224.0" y="252" text-anchor="middle" font-size="20" class="b">19</text><text x="224.0" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">pull requests</text></g>
+<line x1="289.3" y1="232" x2="289.3" y2="270" stroke="#21262d"/>
+<g opacity="1"><animate attributeName="opacity" dur="1.410s" fill="freeze" values="0;0;1" keyTimes="0;0.7518;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="354.7" y="252" text-anchor="middle" font-size="20" class="b">4</text><text x="354.7" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">issues</text></g>
+<line x1="420.0" y1="232" x2="420.0" y2="270" stroke="#21262d"/>
+<g opacity="1"><animate attributeName="opacity" dur="1.490s" fill="freeze" values="0;0;1" keyTimes="0;0.7651;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="485.3" y="252" text-anchor="middle" font-size="20" class="b">20</text><text x="485.3" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">stars earned</text></g>
+<line x1="550.7" y1="232" x2="550.7" y2="270" stroke="#21262d"/>
+<g opacity="1"><animate attributeName="opacity" dur="1.570s" fill="freeze" values="0;0;1" keyTimes="0;0.7771;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="616.0" y="252" text-anchor="middle" font-size="20" class="b">26</text><text x="616.0" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">public repos</text></g>
+<line x1="681.3" y1="232" x2="681.3" y2="270" stroke="#21262d"/>
+<g opacity="1"><animate attributeName="opacity" dur="1.650s" fill="freeze" values="0;0;1" keyTimes="0;0.7879;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="746.7" y="252" text-anchor="middle" font-size="20" class="b">0</text><text x="746.7" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">contributed to</text></g>
+</svg>

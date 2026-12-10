@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="413" height="210" viewBox="0 0 413 210" role="img" aria-label="current streak 1 days, longest 8 days">
+<title>current streak 1 days, longest 8 days</title>
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b2cf5"/><stop offset="1" stop-color="#db2777"/></linearGradient>
+  <linearGradient id="gv" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8b2cf5"/><stop offset="1" stop-color="#db2777"/></linearGradient>
+</defs>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #1f2328; white-space: pre; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  .muted { fill: #656d76; }
+  .cap { font-size: 11px; letter-spacing: 1.2px; fill: #656d76; text-transform: uppercase; }
+  .h { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 13px; fill: #656d76; }
+  .b { font-weight: 700; }
+</style>
+<rect x="0.5" y="0.5" width="412" height="209" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="24" y="27" width="8" height="8" rx="2" fill="url(#g)" transform="rotate(45 28 31)"/><text x="40" y="36" class="h">streaks</text>
+<text x="389" y="36" text-anchor="end" class="h">busiest on Fridays</text>
+<g opacity="1"><animate attributeName="opacity" dur="0.550s" fill="freeze" values="0;0;1" keyTimes="0;0.3636;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="84.8" y="92" text-anchor="middle" font-size="32" class="b" style="fill:url(#g)">1<tspan font-size="15" class="muted" dx="2">d</tspan></text><text x="84.8" y="114" text-anchor="middle" class="cap" font-size="10">current</text><text x="84.8" y="131" text-anchor="middle" font-size="11" class="muted">Dec 10</text></g>
+<g opacity="1"><animate attributeName="opacity" dur="0.670s" fill="freeze" values="0;0;1" keyTimes="0;0.4776;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="206.5" y="92" text-anchor="middle" font-size="32" class="b">8<tspan font-size="15" class="muted" dx="2">d</tspan></text><text x="206.5" y="114" text-anchor="middle" class="cap" font-size="10">longest</text><text x="206.5" y="131" text-anchor="middle" font-size="11" class="muted">Jul 7 – Jul 14</text></g>
+<g opacity="1"><animate attributeName="opacity" dur="0.790s" fill="freeze" values="0;0;1" keyTimes="0;0.5570;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="328.2" y="92" text-anchor="middle" font-size="32" class="b">29<tspan font-size="15" class="muted" dx="2"></tspan></text><text x="328.2" y="114" text-anchor="middle" class="cap" font-size="10">best day</text><text x="328.2" y="131" text-anchor="middle" font-size="11" class="muted">Aug 7</text></g>
+<rect x="29.0" y="160.7" width="42.1" height="21.3" rx="3" fill="#eaeef2"><animate attributeName="height" dur="1.200s" fill="freeze" values="0;0;21.3" keyTimes="0;0.4167;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.200s" fill="freeze" values="182;182;160.7" keyTimes="0;0.4167;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>Mondays: 57</title></rect>
+<text x="50.1" y="198" text-anchor="middle" font-size="10" class="mono muted">M</text>
+<rect x="81.1" y="161.8" width="42.1" height="20.2" rx="3" fill="#eaeef2"><animate attributeName="height" dur="1.250s" fill="freeze" values="0;0;20.2" keyTimes="0;0.4400;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.250s" fill="freeze" values="182;182;161.8" keyTimes="0;0.4400;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>Tuesdays: 54</title></rect>
+<text x="102.2" y="198" text-anchor="middle" font-size="10" class="mono muted">T</text>
+<rect x="133.3" y="161.5" width="42.1" height="20.5" rx="3" fill="#eaeef2"><animate attributeName="height" dur="1.300s" fill="freeze" values="0;0;20.5" keyTimes="0;0.4615;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.300s" fill="freeze" values="182;182;161.5" keyTimes="0;0.4615;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>Wednesdays: 55</title></rect>
+<text x="154.4" y="198" text-anchor="middle" font-size="10" class="mono muted">W</text>
+<rect x="185.4" y="165.6" width="42.1" height="16.4" rx="3" fill="#eaeef2"><animate attributeName="height" dur="1.350s" fill="freeze" values="0;0;16.4" keyTimes="0;0.4815;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.350s" fill="freeze" values="182;182;165.6" keyTimes="0;0.4815;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>Thursdays: 44</title></rect>
+<text x="206.5" y="198" text-anchor="middle" font-size="10" class="mono muted">T</text>
+<rect x="237.6" y="154.0" width="42.1" height="28.0" rx="3" fill="url(#gv)"><animate attributeName="height" dur="1.400s" fill="freeze" values="0;0;28.0" keyTimes="0;0.5000;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.400s" fill="freeze" values="182;182;154.0" keyTimes="0;0.5000;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>Fridays: 75</title></rect>
+<text x="258.6" y="198" text-anchor="middle" font-size="10" class="mono muted">F</text>
+<rect x="289.7" y="169.3" width="42.1" height="12.7" rx="3" fill="#eaeef2"><animate attributeName="height" dur="1.450s" fill="freeze" values="0;0;12.7" keyTimes="0;0.5172;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.450s" fill="freeze" values="182;182;169.3" keyTimes="0;0.5172;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>Saturdays: 34</title></rect>
+<text x="310.8" y="198" text-anchor="middle" font-size="10" class="mono muted">S</text>
+<rect x="341.9" y="180.0" width="42.1" height="2.0" rx="3" fill="#eaeef2"><animate attributeName="height" dur="1.500s" fill="freeze" values="0;0;2.0" keyTimes="0;0.5333;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><animate attributeName="y" dur="1.500s" fill="freeze" values="182;182;180.0" keyTimes="0;0.5333;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><title>Sundays: 4</title></rect>
+<text x="362.9" y="198" text-anchor="middle" font-size="10" class="mono muted">S</text>
+</svg>

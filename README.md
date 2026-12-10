@@ -1,102 +1,96 @@
+<!-- Cards in assets/ are rebuilt daily by .github/workflows/profile.yml (scripts/generate.py). Don't edit them by hand. -->
 
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img alt="Emil (Emn4tor), full-stack dev from Brandenburg, DE" src="assets/hero-light.svg" width="100%">
+</picture>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer"/>
+  <a href="https://emildesigns.de"><img src="https://img.shields.io/badge/emildesigns.de-0d1117?style=for-the-badge&logo=googlechrome&logoColor=a855f7" alt="Website"></a>
+  <a href="https://discord.com/users/1171276279253827754"><img src="https://img.shields.io/badge/Discord-0d1117?style=for-the-badge&logo=discord&logoColor=a855f7" alt="Discord"></a>
+  <a href="https://www.youtube.com/@emn4tor/"><img src="https://img.shields.io/badge/YouTube-0d1117?style=for-the-badge&logo=youtube&logoColor=a855f7" alt="YouTube"></a>
+  <a href="https://instagram.com/emn4tor"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=a855f7" alt="Instagram"></a>
+  <a href="https://twitch.tv/emn4tor"><img src="https://img.shields.io/badge/Twitch-0d1117?style=for-the-badge&logo=twitch&logoColor=a855f7" alt="Twitch"></a>
+  <a href="https://www.paypal.com/paypalme/emn4tor"><img src="https://img.shields.io/badge/PayPal-0d1117?style=for-the-badge&logo=paypal&logoColor=a855f7" alt="PayPal"></a>
 </p>
 
----
+### 🛠️ &nbsp;What I build with
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=35&duration=3000&pause=1000&color=9A3BF7&center=true&vCenter=true&width=700&height=100&lines=%F0%9F%8D%87+Java%2C+Python%2C+HTML%2C+Dart;%F0%9F%9A%80+yellowmc.de;%E2%9B%8F%EF%B8%8F+Minecraft+enthusiast" alt="Typing SVG" />
-</div>
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=rust,ts,cs,cpp,java,py,dart,swift,lua&theme=dark" height="40" alt="Rust, TypeScript, C#, C++, Java, Python, Dart, Swift, Lua"></td>
+  </tr>
+  <tr>
+    <td><b>Apps & web</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,tauri,qt,flutter,threejs&theme=dark" height="40" alt="React, Next.js, Vite, Tailwind, Tauri, Qt, Flutter, Three.js"></td>
+  </tr>
+  <tr>
+    <td><b>Backend & infra</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,firebase,sqlite,docker,nginx,githubactions&theme=dark" height="40" alt="Node.js, Express, Firebase, SQLite, Docker, Nginx, GitHub Actions"></td>
+  </tr>
+  <tr>
+    <td><b>Games, hardware & 3D</b></td>
+    <td><img src="https://skillicons.dev/icons?i=godot,robloxstudio,gradle,arduino,blender&theme=dark" height="40" alt="Godot, Roblox Studio, Gradle (Paper plugins), Arduino / ESP32, Blender"></td>
+  </tr>
+  <tr>
+    <td><b>Daily driver</b></td>
+    <td><img src="https://skillicons.dev/icons?i=arch,linux,git&theme=dark" height="40" alt="Arch Linux, Linux, Git"></td>
+  </tr>
+</table>
 
----
+### 📊 &nbsp;Stats
 
-<details>
-  <summary><h2 align="center">📱 Socials</h2></summary>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg">
+  <img alt="GitHub activity over the last 12 months" src="assets/overview-light.svg" width="100%">
+</picture>
 
-  <div align="center">
-    <a href="https://discord.com/users/1171276279253827754" target="_blank">
-      <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
-    </a>
-    <a href="https://www.youtube.com/@emn4tor/" target="_blank">
-      <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
-    </a>
-    <a href="https://instagram.com/emn4tor" target="_blank">
-      <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-    </a>
-    <a href="https://twitch.tv/emn4tor" target="_blank">
-      <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitch/default.svg" width="52" height="40" alt="twitch logo"  />
-    </a>
-    <a href="https://www.paypal.com/paypalme/emn4tor" target="_blank">
-      <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/paypal/default.svg" width="52" height="40" alt="paypal logo"  />
-    </a>
-    <!-- Add other social icons here -->
-  </div>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg">
+    <img alt="Contribution streaks" src="assets/streak-light.svg" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+    <img alt="Most used languages" src="assets/languages-light.svg" width="49%">
+  </picture>
+</p>
 
-</details>
+### 📌 &nbsp;Featured
 
----
+<p>
+  <a href="https://github.com/Emn4tor/Seal">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/repo-seal-dark.svg">
+      <img alt="Seal: peer-to-peer, end-to-end encrypted chat" src="assets/repo-seal-light.svg" width="49%">
+    </picture>
+  </a>
+  <a href="https://github.com/jojo2k7/atoll">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/repo-atoll-dark.svg">
+      <img alt="Atoll: a dynamic island for KDE Plasma" src="assets/repo-atoll-light.svg" width="49%">
+    </picture>
+  </a>
+</p>
 
-<details>
-  <summary><h2 align="center">💻 Techstack</h2></summary>
+### 🎧 &nbsp;Right now
 
-  <div align="center">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="40" alt="pycharm logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rider/rider-original.svg" height="40" alt="jetbrains logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="jetbrains logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webstorm/webstorm-original.svg" height="40" alt="jetbrains logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="jetbrains logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="40" alt="apache logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" height="40" alt="chrome logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="40" alt="android logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" height="40" alt="debian logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fedora/fedora-original.svg" height="40" alt="linux logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" height="40" alt="windows8 logo"  />
-    <img width="12" />
-  </div>
+<p>
+  <a href="https://discord.com/users/1397925965249773620">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://lanyard.cnrad.dev/api/1397925965249773620?idleMessage=Ain't%20doing%20nothing%20rn%20-%20prolly%20sleeping&theme=dark&showDisplayName=true&hideDecoration=true&borderRadius=12px">
+      <img alt="Live Discord status" src="https://lanyard.cnrad.dev/api/1397925965249773620?idleMessage=Ain't%20doing%20nothing%20rn%20-%20prolly%20sleeping&theme=light&showDisplayName=true&hideDecoration=true&borderRadius=12px">
+    </picture>
+  </a>
+</p>
 
+<p>
+  <img src="https://wakatime.com/badge/user/032b60eb-cbef-4a22-8080-727ab2a727cf.svg?style=for-the-badge" alt="Time coded (WakaTime)">
+  <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FEmn4tor&label=PROFILE%20VIEWS&labelColor=%230d1117&countColor=%23a855f7&style=for-the-badge" alt="Profile views">
+</p>
 
-  <br clear="both">
-
-  <div align="center">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="python logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="python logo"  />
-  </div>
-</details>
-
----
-
-<details>
-  <summary><h2 align="center">🚀 Stats</h2></summary>
-
-  <div align="center">
-    <div style="display: flex; flex-direction: row;">
-      <a href="https://discord.com/users/1397925965249773620"><img src="https://lanyard.cnrad.dev/api/1397925965249773620?idleMessage=Ain't%20doing%20nothing%20rn%20-%20prolly%20sleeping&theme=dark&showDisplayName=true&hideDecoration=true" /></a>
-      <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FEmn4tor&countColor=%23f47373" />
-      <img src="https://wakatime.com/badge/user/032b60eb-cbef-4a22-8080-727ab2a727cf.svg" />
-    </div>
-  </div>
-
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Emn4tor/emn4tor/output/snake-dark.svg">
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/Emn4tor/emn4tor/output/snake-light.svg" width="100%">
+</picture>
