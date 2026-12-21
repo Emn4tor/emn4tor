@@ -14,7 +14,7 @@
 </style>
 <rect x="0.5" y="0.5" width="839" height="289" rx="12" fill="#ffffff" stroke="#d0d7de"/>
 <rect x="28" y="31" width="8" height="8" rx="2" fill="url(#g)" transform="rotate(45 32 35)"/><text x="44" y="40" class="h">github activity</text>
-<text x="812" y="40" text-anchor="end" class="h">updated 20 Dec 2026</text>
+<text x="812" y="40" text-anchor="end" class="h">updated 21 Dec 2026</text>
 <text x="28" y="96" class="cap">contributions · last 12 months</text>
 <text x="26" y="152" font-size="54" class="b" style="fill:url(#g)" letter-spacing="-1">325</text>
 <text x="28" y="182" font-size="13" class="muted">624 all-time · on GitHub since 2021</text>
@@ -90,7 +90,7 @@
 <line x1="289.3" y1="232" x2="289.3" y2="270" stroke="#eaeef2"/>
 <g opacity="1"><animate attributeName="opacity" dur="1.410s" fill="freeze" values="0;0;1" keyTimes="0;0.7518;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="354.7" y="252" text-anchor="middle" font-size="20" class="b">4</text><text x="354.7" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">issues</text></g>
 <line x1="420.0" y1="232" x2="420.0" y2="270" stroke="#eaeef2"/>
-<g opacity="1"><animate attributeName="opacity" dur="1.490s" fill="freeze" values="0;0;1" keyTimes="0;0.7651;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="485.3" y="252" text-anchor="middle" font-size="20" class="b">20</text><text x="485.3" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">stars earned</text></g>
+<g opacity="1"><animate attributeName="opacity" dur="1.490s" fill="freeze" values="0;0;1" keyTimes="0;0.7651;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="485.3" y="252" text-anchor="middle" font-size="20" class="b">21</text><text x="485.3" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">stars earned</text></g>
 <line x1="550.7" y1="232" x2="550.7" y2="270" stroke="#eaeef2"/>
 <g opacity="1"><animate attributeName="opacity" dur="1.570s" fill="freeze" values="0;0;1" keyTimes="0;0.7771;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/><text x="616.0" y="252" text-anchor="middle" font-size="20" class="b">26</text><text x="616.0" y="271" text-anchor="middle" class="cap" font-size="10" letter-spacing="1">public repos</text></g>
 <line x1="681.3" y1="232" x2="681.3" y2="270" stroke="#eaeef2"/>
