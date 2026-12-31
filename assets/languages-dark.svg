@@ -18,10 +18,10 @@
 <clipPath id="bar"><rect x="24" y="58" width="365" height="10" rx="5"/></clipPath>
 <rect x="24" y="58" width="365" height="10" rx="5" fill="#21262d"/>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="58" width="231.57" height="10" fill="#dea584" opacity="1"><animate attributeName="opacity" dur="0.450s" fill="freeze" values="0;0;1" keyTimes="0;0.3333;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
-<rect x="255.07" y="58" width="95.58" height="10" fill="#3178c6" opacity="1"><animate attributeName="opacity" dur="0.520s" fill="freeze" values="0;0;1" keyTimes="0;0.4231;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
-<rect x="350.15" y="58" width="22.40" height="10" fill="#3572A5" opacity="1"><animate attributeName="opacity" dur="0.590s" fill="freeze" values="0;0;1" keyTimes="0;0.4915;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
-<rect x="372.05" y="58" width="12.98" height="10" fill="#b07219" opacity="1"><animate attributeName="opacity" dur="0.660s" fill="freeze" values="0;0;1" keyTimes="0;0.5455;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
+<rect x="24.00" y="58" width="231.48" height="10" fill="#dea584" opacity="1"><animate attributeName="opacity" dur="0.450s" fill="freeze" values="0;0;1" keyTimes="0;0.3333;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
+<rect x="254.98" y="58" width="95.54" height="10" fill="#3178c6" opacity="1"><animate attributeName="opacity" dur="0.520s" fill="freeze" values="0;0;1" keyTimes="0;0.4231;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
+<rect x="350.02" y="58" width="22.53" height="10" fill="#3572A5" opacity="1"><animate attributeName="opacity" dur="0.590s" fill="freeze" values="0;0;1" keyTimes="0;0.4915;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
+<rect x="372.06" y="58" width="12.97" height="10" fill="#b07219" opacity="1"><animate attributeName="opacity" dur="0.660s" fill="freeze" values="0;0;1" keyTimes="0;0.5455;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
 <rect x="384.53" y="58" width="4.28" height="10" fill="#f1e05a" opacity="1"><animate attributeName="opacity" dur="0.730s" fill="freeze" values="0;0;1" keyTimes="0;0.5890;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
 <rect x="388.31" y="58" width="1.19" height="10" fill="#7355dd" opacity="1"><animate attributeName="opacity" dur="0.800s" fill="freeze" values="0;0;1" keyTimes="0;0.6250;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.2 1"/></rect>
 </g>
